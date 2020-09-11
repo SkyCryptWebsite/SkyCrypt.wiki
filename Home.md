@@ -1,5 +1,5 @@
 # Welcome to SkyCrypt Wiki
-There isn't nothing yet so uhhhh have a picture of a cheese grater or something idk 
+There is nothing here so uhhhh have a picture of a cheese grater or something idk 
 
 
 
